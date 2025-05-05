@@ -3,7 +3,7 @@
 
 <img src="https://github.com/user-attachments/assets/0b4c76e1-20be-451c-8b76-81173973a770" width="300px">
 
-> Tabela que mostra os níveis, tipos e técnicas de testes de software.
+>  Para cada momento do ciclo de vida de um determinado produto de software, deve-se utilizar diferentes abordagens, o que inclui técnicas, ferramentas e pessoas
 
 ---
 
@@ -22,4 +22,18 @@ A depender do contexto e da preferência do profissional ou da empresa, há dive
 - **Teste de Estresse** – Leva o sistema a **condições extremas** para verificar sua estabilidade e capacidade de recuperação.
 
 ---
+### 🔍 Tipos de Testes de API e seus Níveis
 
+Esses testes geralmente se encaixam no nível de **integração**, mas podem também envolver níveis de **sistema** e **aceitação**, dependendo do objetivo:
+
+| Tipo de Teste           | Objetivo Principal                                            | Nível de Teste         |
+|-------------------------|---------------------------------------------------------------|------------------------|
+| **Funcional**           | Verificar se a API responde corretamente às entradas válidas  | Integração / Sistema   |
+| **Aceitação**           | Garantir que a API atende aos critérios de negócio definidos  | Sistema / Aceitação    |
+| **Sanidade**            | Checar rapidamente se a API está funcionando após mudanças    | Sistema                |
+| **Contrato**            | Validar a estrutura e o formato da resposta (ex: JSON, Swagger) | Integração            |
+| **Saúde dos Endpoints** | Verificar se os endpoints estão acessíveis e estáveis         | Sistema / Produção     |
+
+> 💡 **Observação**: Esses testes não costumam ser unitários, pois envolvem chamadas reais à API.
+
+---
