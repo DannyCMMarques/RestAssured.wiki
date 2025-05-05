@@ -1,4 +1,3 @@
-# 🧪 Tipos de Testes
 
 ## Níveis, Tipos e Técnicas
 
