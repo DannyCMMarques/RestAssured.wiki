@@ -22,18 +22,3 @@ A depender do contexto e da preferência do profissional ou da empresa, há dive
 - **Teste de Estresse** – Leva o sistema a **condições extremas** para verificar sua estabilidade e capacidade de recuperação.
 
 ---
-### 🔍 Tipos de Testes de API e seus Níveis
-
-Esses testes geralmente se encaixam no nível de **integração**, mas podem também envolver níveis de **sistema** e **aceitação**, dependendo do objetivo:
-
-| Tipo de Teste           | Objetivo Principal                                            | Nível de Teste         |
-|-------------------------|---------------------------------------------------------------|------------------------|
-| **Funcional**           | Verificar se a API responde corretamente às entradas válidas  | Integração / Sistema   |
-| **Aceitação**           | Garantir que a API atende aos critérios de negócio definidos  | Sistema / Aceitação    |
-| **Sanidade**            | Checar rapidamente se a API está funcionando após mudanças    | Sistema                |
-| **Contrato**            | Validar a estrutura e o formato da resposta (ex: JSON, Swagger) | Integração            |
-| **Saúde dos Endpoints** | Verificar se os endpoints estão acessíveis e estáveis         | Sistema / Produção     |
-
-> 💡 **Observação**: Esses testes não costumam ser unitários, pois envolvem chamadas reais à API.
-
----
