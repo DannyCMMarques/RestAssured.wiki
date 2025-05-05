@@ -1,8 +1,10 @@
 # 🧪 Tipos de Testes
 
-![Níveis, Tipos e Técnicas](https://github.com/user-attachments/assets/0b4c76e1-20be-451c-8b76-81173973a770)
+## Níveis, Tipos e Técnicas
 
-> Essa tabela resume **como**, **quando** e **o que testar** em diferentes níveis do processo de qualidade de software.
+<img src="https://github.com/user-attachments/assets/0b4c76e1-20be-451c-8b76-81173973a770" width="300px">
+
+> Tabela que mostra os níveis, tipos e técnicas de testes de software.
 
 ---
 
